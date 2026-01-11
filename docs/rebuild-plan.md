@@ -15,12 +15,14 @@
 ### Content Inventory
 | System | ROM Count | Notes |
 |--------|-----------|-------|
-| Arcade | 595 | Split across mame2000/2003/2010/advmame |
-| Ports | 4469 | Doom, Quake, Duke3d, etc. (large data files) |
+| Arcade | 248 | Split across mame2000/2003/2010/advmame |
+| Ports | 4,469 | Marathon Infinity (thousands of .dds texture files), Doom, Quake, Duke3d |
 | NES | 27 | |
 | Sega32x | 11 | |
 | Atari 2600 | 10 | |
 | Other | ~20 files | Dreamcast, Mac, Amiga, ScummVM, etc. |
+
+**Total Backup:** 1.7 GB, 26,507 files (includes configs, BIOS, saves, metadata)
 
 ### MAME Configuration (Current Chaos)
 - Multiple core versions: mame2000, mame2003, mame2010, advmame, mame4all

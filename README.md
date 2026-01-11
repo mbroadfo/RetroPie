@@ -12,9 +12,11 @@ This workspace manages the backup and rebuild of your RetroPie gaming keypad sys
 ```
 
 This will:
+- ✅ Auto-setup SSH keys for passwordless authentication (first run only)
 - ✅ Pull all ROMs, BIOS, configs, metadata from pi@192.168.10.155
 - ✅ Create a dated backup in `./backups/GamePie_YYYY-MM-DD_HHMMSS/`
-- ✅ Generate manifest and SHA256 hashes
+- ✅ Generate manifest and SHA256 hashes for integrity verification
+- ✅ Show timing metrics for each backup step
 - ✅ Make your shop PC the system of record
 
 ---
@@ -44,7 +46,8 @@ RetroPie/
 
 - **Pi Model:** Raspberry Pi 3
 - **Current OS:** Raspbian Stretch (unsupported, EOL)
-- **IP Address:** 192.168.10.155
+- **Backup Size:** ~1.7 GB (26,507 files)
+- **ROM Count:** 248 arcade, 27 NES, 11 Sega32x, 4,469 ports (Marathon Infinity textures)
 - **Hostname:** GamePie
 - **ROM Count:** ~595 arcade, 27 NES, 11 Sega32x, 4469 ports
 - **Systems:** Arcade (MAME 2000/2003/2010), NES, Atari 2600, Sega32x, Ports, etc.
@@ -82,6 +85,30 @@ RetroPie/
 > We preserve state (ROMs, configs), not runtime (OS, emulators).
 
 ---
+Features
+
+### Passwordless SSH Authentication
+On first run, the script will:
+1. Check for existing SSH keys
+2. Generate RSA 4096-bit key pair if needed
+3. Prompt to install public key on the Pi
+4. Test passwordless connection
+5. All subsequent backups run without password prompts
+
+### Timing Metrics
+The script displays duration for each backup step:
+- Individual source copy times
+- Saves archive creation
+- SHA256 hash generation
+- Total backup time in minutes
+
+### Integrity Verification
+Every backup includes:
+- `manifest.txt` - What was backed up and when
+- `sha256sums.txt` - Hash of every file (26,506+ entries)
+- Use to verify backup integrity or detect changes
+
+---
 
 ## Troubleshooting
 
@@ -89,11 +116,9 @@ RetroPie/
 ```powershell
 # Test connectivity
 ssh pi@192.168.10.155 "hostname && date"
-```
 
-### Missing rsync (fallback to scp)
-The script automatically uses `scp` if `rsync` isn't available. Install rsync for Windows:
-```powershell
+# If prompted for password after SSH key setup, check key permissions
+icacls $env:USERPROFILE\.ssh\id_rsa
 winget install rsync
 ```
 
