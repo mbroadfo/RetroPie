@@ -297,6 +297,8 @@ $timestamp = Get-Date -Format "yyyy-MM-dd_HHmmss"
 Write-Host "Starting backup..." -ForegroundColor Green
 Write-Host ""
 
+$backupStartTime = Get-Date
+
 # Copy each source
 $sourceCount = 0
 foreach ($s in $Sources) {
@@ -305,6 +307,7 @@ foreach ($s in $Sources) {
     $localName = $s.Local
     $localPath = Join-Path $Dest $localName
     
+    $stepStartTime = Get-Date
     Write-Host "[$sourceCount/$($Sources.Count)] Copying: $remote" -ForegroundColor Cyan
 
     # Detect if remote is likely a file
@@ -345,11 +348,16 @@ foreach ($s in $Sources) {
             )
         }
     }
+    
+    $stepEndTime = Get-Date
+    $stepDuration = ($stepEndTime - $stepStartTime).TotalSeconds
+    Write-Host "[COMPLETE] Took $($stepDuration.ToString('0.00')) seconds" -ForegroundColor Green
     Write-Host ""
 }
 
 # Optional: saves-only tarball (streamed from Pi)
 if ($IncludeSavesOnlyArchive) {
+    $archiveStartTime = Get-Date
     Write-Host "Creating saves-only archive (streamed from Pi)..." -ForegroundColor Green
     $savesTar = Join-Path $Dest "saves_only.tar.gz"
 
@@ -360,7 +368,9 @@ if ($IncludeSavesOnlyArchive) {
         } else {
             & ssh "$PiUser@$PiHost" $cmd | Out-File -Encoding byte -FilePath $savesTar
         }
-        Write-Host "[OK] Saves archive created: saves_only.tar.gz" -ForegroundColor Green
+        $archiveEndTime = Get-Date
+        $archiveDuration = ($archiveEndTime - $archiveStartTime).TotalSeconds
+        Write-Host "[OK] Saves archive created: saves_only.tar.gz ($($archiveDuration.ToString('0.00'))s)" -ForegroundColor Green
     } catch {
         Write-Host "[SKIP] Saves archive failed (saves already in roms backup)" -ForegroundColor Yellow
     }
@@ -368,15 +378,19 @@ if ($IncludeSavesOnlyArchive) {
 }
 
 # Generate SHA256 hashes for verification
+$hashStartTime = Get-Date
 Write-Host "Generating SHA256 hashes (this may take a while)..." -ForegroundColor Yellow
 $hashPath = Join-Path $Dest "sha256sums.txt"
 Get-ChildItem -Path $Dest -Recurse -File |
+    Where-Object { $_.Name -ne "sha256sums.txt" } |
     ForEach-Object {
         $h = Get-FileHash -Algorithm SHA256 -Path $_.FullName
         $relPath = $_.FullName.Substring($Dest.Length + 1)
         "{0}  {1}" -f $h.Hash, $relPath
     } | Set-Content -Path $hashPath -Encoding UTF8
-
+$hashEndTime = Get-Date
+$hashDuration = ($hashEndTime - $hashStartTime).TotalSeconds
+Write-Host "[COMPLETE] Hash generation took $($hashDuration.ToString('0.00')) seconds" -ForegroundColor Green
 Write-Host ""
 Write-Host "===========================================" -ForegroundColor Green
 Write-Host "[SUCCESS] BACKUP COMPLETE" -ForegroundColor Green
@@ -384,6 +398,10 @@ Write-Host "===========================================" -ForegroundColor Green
 Write-Host "Location:  $Dest" -ForegroundColor Cyan
 Write-Host "Manifest:  manifest.txt" -ForegroundColor Cyan
 Write-Host "Hashes:    sha256sums.txt" -ForegroundColor Cyan
+Write-Host ""
+$backupEndTime = Get-Date
+$totalDuration = ($backupEndTime - $backupStartTime).TotalMinutes
+Write-Host "Total backup time: $($totalDuration.ToString('0.00')) minutes" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "Your Pi SD card is now disposable." -ForegroundColor Yellow
 Write-Host "This backup is your system of record." -ForegroundColor Yellow
