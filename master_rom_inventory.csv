@@ -1,0 +1,267 @@
+system,rom_name,filename,game_title,year,manufacturer,players,play_mode,control_type,total_buttons,button_functions,joystick_buttons,panel_buttons_p1,panel_buttons_p2,coins,file_size_mb
+arcade,amidar,amidar.zip,Amidar,1981,Konami,2,Alternating,Joystick 4-way,1,Jump,,,3,0.02
+arcade,anteater,anteater.zip,Anteater,1982,[Stern] (Tago license),2,Alternating,Joystick 4-way,1,,,,2,0.01
+arcade,arkanoid,arkanoid.zip,Arkanoid (World),1986,Taito Corporation Japan,2,Alternating,Rotary,1,Fire/Release Ball,,,2,0.07
+arcade,armora,armora.zip,Armor Attack,1980,Cinematronics,2,Alternating,Button Only,4,,,,1,0.01
+arcade,armorcar,armorcar.zip,Armored Car (set 1),1981,Stern,2,Alternating,Joystick 4-way,2,,,,2,0.02
+arcade,asteroid,asteroid.zip,Asteroids (rev 2),1979,Atari,1,1-Player,Button Only,5,Rotate Left|Rotate Right|Thrust|Fire|Hyperspace,,,3,0.01
+arcade,astdelux,astdelux.zip,Asteroids Deluxe (rev 2),1980,Atari,1,1-Player,Button Only,5,,,,3,0.01
+arcade,astrob,astrob.zip,Astro Blaster (version 3),1981,Sega,2,Alternating,Button Only,4,,,,2,0.03
+arcade,astrof,astrof.zip,Astro Fighter (set 1),1979,Data East,2,Alternating,Button Only,3,,,,1,0.01
+arcade,astinvad,astinvad.zip,Astro Invader,1980,Stern,2,Alternating,Button Only,3,,,,1,0.01
+arcade,aztarac,aztarac.zip,Aztarac,1983,Centuri,1,1-Player,,,,,,1,0.03
+arcade,bagman,bagman.zip,Bagman,1982,Valadon Automation,2,Alternating,,,,,,4,0.02
+arcade,barrier,barrier.zip,Barrier,1979,Vectorbeam,2,Alternating,,,,,,1,0.0
+arcade,bzone,bzone.zip,Battle Zone (set 1),1980,Atari,1,1-Player,,,,,,2,0.01
+arcade,atlantis,atlantis.zip,Battle of Atlantis (set 1),1981,Comsoft,2,Alternating,,,,,,2,0.01
+arcade,battles,battles.zip,Battles,1982,bootleg,2,Alternating,,,,,,2,0.04
+arcade,berzerk,berzerk.zip,Berzerk (set 1),1980,Stern,2,Alternating,,,,,,3,0.01
+arcade,bking,bking.zip,Birdie King,1982,Taito Corporation,2,Alternating,,,,,,2,0.03
+arcade,blkhole,blkhole.zip,Black Hole,1981,TDS,2,Alternating,,,,,,1,0.01
+arcade,bwidow,bwidow.zip,Black Widow,1982,Atari,1,1-Player,,,,,,2,0.03
+arcade,blstroid,blstroid.zip,Blasteroids (rev 4),1987,Atari Games,2,Alternating,,,,,,3,0.58
+arcade,blockade,blockade.zip,Blockade,1976,Gremlin,2,Alternating,,,,,,1,0.0
+arcade,blueprnt,blueprnt.zip,Blue Print (Midway),1982,[Zilec Electronics] Bally Midway,2,Alternating,,,,,,2,0.02
+arcade,bombjack,bombjack.zip,Bomb Jack (set 1),1984,Tehkan,2,Alternating,,,,,,2,0.05
+arcade,boothill,boothill.zip,Boot Hill,1977,Midway,2,Alternating,,,,,,1,0.01
+arcade,bosco,bosco.zip,Bosconian (new version),1981,Namco,2,Alternating,,,,,,3,0.04
+arcade,boxingb,boxingb.zip,Boxing Bugs,1981,Cinematronics,2,Alternating,,,,,,1,0.03
+arcade,bradley,bradley.zip,Bradley Trainer,1980,Atari,1,1-Player,,,,,,2,0.01
+arcade,bublbobl,bublbobl.zip,Bubble Bobble,1986,Taito Corporation,2,Alternating,,,,,,2,0.17
+arcade,bubbles,bubbles.zip,Bubbles,1982,Williams,1,1-Player,,,,,,2,0.03
+arcade,buckrog,buckrog.zip,Buck Rogers: Planet of Zoom,1982,Sega,1,1-Player,,,,,,2,0.08
+arcade,bnj,bnj.zip,Bump 'n' Jump,1982,Data East USA (Bally Midway license),2,Alternating,,,,,,2,0.02
+arcade,btime,btime.zip,Burger Time (Data East set 1),1982,Data East Corporation,2,Alternating,,,,,,2,0.02
+arcade,brubber,brubber.zip,Burnin' Rubber,1982,Data East,2,Alternating,,,,,,2,0.02
+arcade,canyon,canyon.zip,Canyon Bomber,1977,Atari,2,Simultaneous,,,,,,2,0.0
+arcade,carnival,carnival.zip,Carnival (upright),1980,Sega,1,1-Player,,,,,,1,0.01
+arcade,centiped,centiped.zip,Centipede (revision 3),1980,Atari,2,Alternating,,,,,,2,0.01
+arcade,circus,circus.zip,Circus,1977,Exidy,1,1-Player,,,,,,1,0.01
+arcade,congo,congo.zip,Congo Bongo,1983,Sega,2,Alternating,,,,,,2,0.05
+arcade,cavenger,cavenger.zip,Cosmic Avenger,1981,Universal,2,Alternating,,,,,,2,0.02
+arcade,cchasm,cchasm.zip,Cosmic Chasm (set 1),1983,Cinematronics / GCE,1,1-Player,,,,,,3,0.03
+arcade,cosmicg,cosmicg.zip,Cosmic Guerilla,1979,Universal,2,Alternating,,,,,,1,0.01
+arcade,cracksht,cracksht.zip,Crackshot (version 2.0),1985,Exidy,1,1-Player,,,,,,2,0.22
+arcade,cclimber,cclimber.zip,Crazy Climber (US),1980,Nichibutsu,2,Alternating,,,,,,2,0.03
+arcade,crossbow,crossbow.zip,Crossbow (version 2.0),1983,Exidy,1,1-Player,,,,,,2,0.27
+arcade,crush,crush.zip,Crush Roller (Kural Samno),1981,Kural Samno Electric,2,Alternating,,,,,,2,0.02
+arcade,ccastles,ccastles.zip,Crystal Castles (version 4),1983,Atari,2,Alternating,,,,,,3,0.03
+arcade,defender,defender.zip,Defender (Red label),1980,Williams,1,1-Player,,,,,,2,0.02
+arcade,demoderb,demoderb.zip,Demolition Derby,1984,Bally Midway,4,1-Player,,,,,,4,0.06
+arcade,demon,demon.zip,Demon,1982,Rock-ola,2,Alternating,,,,,,1,0.01
+arcade,depthch,depthch.zip,Depthcharge,1977,Gremlin,1,1-Player,,,,,,1,0.0
+arcade,digdug,digdug.zip,Dig Dug (set 1),1982,Namco,2,Alternating,,,,,,2,0.03
+arcade,digdug2,digdug2.zip,Dig Dug II (New Ver.),1985,Namco,2,Alternating,,,,,,2,0.03
+arcade,digger,digger.zip,Digger,1980,Sega,1,1-Player,,,,,,1,0.01
+arcade,dotron,dotron.zip,Discs of Tron (Upright),1983,Bally Midway,1,1-Player,,,,,,2,0.07
+arcade,dorunrun,dorunrun.zip,Do! Run Run (set 1),1984,Universal,2,Alternating,,,,,,2,0.04
+arcade,dodgem,dodgem.zip,Dodgem,1979,Zaccaria,1,1-Player,,,,,,1,0.01
+arcade,dkong,dkong.zip,Donkey Kong (US set 1),1981,Nintendo of America,2,Alternating,,,,,,1,0.02
+arcade,dkong3,dkong3.zip,Donkey Kong 3 (US),1983,Nintendo of America,2,Alternating,,,,,,3,0.04
+arcade,dkongjr,dkongjr.zip,Donkey Kong Junior (US),1982,Nintendo of America,2,Alternating,,,,,,1,0.03
+arcade,elevator,elevator.zip,Elevator Action,1983,Taito Corporation,2,Alternating,,,,,,3,0.04
+arcade,elim2,elim2.zip,"Eliminator (2 Players, set 1)",1981,Gremlin,2,Alternating,,,,,,3,0.02
+arcade,exterm,exterm.zip,Exterminator,1989,Gottlieb / Premier Technology,2,Alternating,,,,,,2,0.9
+arcade,fireone,fireone.zip,Fire One,1979,Exidy,2,Alternating,,,,,,2,0.02
+arcade,foodf,foodf.zip,Food Fight (rev 3),1982,Atari,2,Alternating,,,,,,3,0.05
+arcade,frogger,frogger.zip,Frogger,1981,Konami,2,Alternating,,,,,,2,0.02
+arcade,frontlin,frontlin.zip,Front Line,1982,Taito Corporation,2,Alternating,,,,,,3,0.04
+arcade,fnkyfish,fnkyfish.zip,Funky Fish,1981,Sun Electronics,2,Alternating,,,,,,1,0.02
+arcade,galaga88,galaga88.zip,Galaga '88 (set 1),1987,Namco,2,Alternating,,,,,,2,0.6
+arcade,galaga,galaga.zip,Galaga (Namco),1981,Namco,2,Alternating,,,,,,3,0.02
+arcade,galaga3,galaga3.zip,Galaga 3 (rev. C),1984,Namco,2,Alternating,,,,,,2,0.05
+arcade,galaxian,galaxian.zip,Galaxian (Namco set 1),1979,Namco,2,Alternating,,,,,,2,0.01
+arcade,galxwars,galxwars.zip,Galaxy Wars (Universal set 1),1979,Universal,2,Alternating,,,,,,1,0.01
+arcade,gaplus,gaplus.zip,Gaplus (rev. D),1984,Namco,2,Alternating,,,,,,2,0.05
+arcade,gauntlet,gauntlet.zip,Gauntlet (rev 14),1985,Atari Games,4,Simultaneous,,,,,,4,0.24
+arcade,gaunt2,gaunt2.zip,Gauntlet II,1986,Atari Games,4,Simultaneous,,,,,,4,0.3
+arcade,gorf,gorf.zip,Gorf,1981,Midway,2,Alternating,,,,,,2,0.02
+arcade,gravitar,gravitar.zip,Gravitar (version 3),1982,Atari,1,1-Player,,,,,,2,0.02
+arcade,gridlee,gridlee.zip,Gridlee,1983,Videa,2,Alternating,,,,,,2,0.02
+arcade,gunfight,gunfight.zip,Gun Fight,1975,Midway,2,Alternating,,,,,,1,0.0
+arcade,gyruss,gyruss.zip,Gyruss (Konami),1983,Konami,2,Alternating,,,,,,2,0.04
+arcade,headon,headon.zip,Head On (2 players),1979,Gremlin,1,1-Player,,,,,,1,0.01
+arcade,irobot,irobot.zip,"I, Robot",1983,Atari,1,1-Player,,,,,,3,0.08
+arcade,insector,insector.zip,Insector (prototype),1982,Gottlieb,2,Alternating,,,,,,2,0.03
+arcade,invinco,invinco.zip,Invinco,1979,Sega,1,1-Player,,,,,,1,0.01
+arcade,jack,jack.zip,Jack the Giantkiller (set 1),1982,Cinematronics,2,Alternating,,,,,,2,0.03
+arcade,journey,journey.zip,Journey,1983,Bally Midway,2,Alternating,,,,,,2,0.06
+arcade,joust,joust.zip,Joust (White/Green label),1982,Williams,2,Simultaneous,,,,,,2,0.03
+arcade,joust2,joust2.zip,Joust 2 - Survival of the Fittest (set 1),1986,Williams,2,Simultaneous,,,,,,2,0.15
+arcade,jrpacman,jrpacman.zip,Jr. Pac-Man,1983,Bally Midway,2,Alternating,,,,,,3,0.03
+arcade,jumpbug,jumpbug.zip,Jump Bug,1981,Rock-ola,2,Alternating,,,,,,2,0.03
+arcade,jumpcoas,jumpcoas.zip,Jump Coaster,1983,Kaneko,2,Alternating,,,,,,2,0.02
+arcade,junglek,junglek.zip,Jungle King (Japan),1982,Taito Corporation,2,Alternating,,,,,,3,0.04
+arcade,jungler,jungler.zip,Jungler,1981,Konami,2,Alternating,,,,,,2,0.01
+arcade,kangaroo,kangaroo.zip,Kangaroo,1982,Sun Electronics,2,Alternating,,,,,,2,0.03
+arcade,ladybug,ladybug.zip,Lady Bug,1981,Universal,2,Alternating,,,,,,2,0.02
+arcade,lazercmd,lazercmd.zip,Lazer Command,1976,"Meadows Games, Inc.",2,Alternating,,,,,,1,0.0
+arcade,lnc,lnc.zip,Lock'n'Chase,1981,Data East Corporation,2,Alternating,,,,,,2,0.02
+arcade,llander,llander.zip,Lunar Lander (rev 2),1979,Atari,1,1-Player,,,,,,3,0.01
+arcade,lrescue,lrescue.zip,Lunar Rescue,1979,Taito,2,Alternating,,,,,,1,0.01
+arcade,mplanets,mplanets.zip,Mad Planets,1983,Gottlieb,1,1-Player,,,,,,2,0.04
+arcade,mhavoc,mhavoc.zip,Major Havoc (rev 3),1983,Atari,2,Alternating,,,,,,2,0.07
+arcade,mappy,mappy.zip,Mappy (US),1983,Namco,2,Alternating,,,,,,2,0.03
+arcade,marble,marble.zip,Marble Madness (set 1),1984,Atari Games,2,Simultaneous,,,,,,3,0.2
+arcade,mario,mario.zip,Mario Bros. (US),1983,Nintendo of America,2,Alternating,,,,,,2,0.03
+arcade,milliped,milliped.zip,Millipede,1982,Atari,2,Alternating,,,,,,2,0.01
+arcade,minefld,minefld.zip,Minefield,1983,Stern,1,1-Player,,,,,,2,0.02
+arcade,mineswpr,mineswpr.zip,Minesweeper,1977,Amutech,2,Alternating,,,,,,1,0.0
+arcade,missile,missile.zip,Missile Command (set 1),1980,Atari,2,Alternating,,,,,,3,0.01
+arcade,monsterb,monsterb.zip,Monster Bash,1982,Sega,2,Alternating,,,,,,2,0.05
+arcade,moonal2,moonal2.zip,Moon Alien Part 2,1980,Nichibutsu,2,Alternating,,,,,,2,0.01
+arcade,mooncrst,mooncrst.zip,Moon Cresta (Nichibutsu),1980,Nichibutsu,2,Alternating,,,,,,2,0.02
+arcade,mpatrol,mpatrol.zip,Moon Patrol,1982,Irem,2,Alternating,,,,,,3,0.02
+arcade,mshuttle,mshuttle.zip,Moon Shuttle (US?),1981,Nichibutsu,2,Alternating,,,,,,2,0.03
+arcade,moonwar,moonwar.zip,Moonwar,1981,Stern,2,Alternating,,,,,,2,0.02
+arcade,mtrap,mtrap.zip,Mouse Trap (version 5),1981,Exidy,1,1-Player,,,,,,2,0.03
+arcade,mrdo,mrdo.zip,Mr. Do!,1982,Universal,2,Alternating,,,,,,2,0.03
+arcade,docastle,docastle.zip,Mr. Do's Castle (set 1),1983,Universal,2,Alternating,,,,,,2,0.03
+arcade,dowild,dowild.zip,Mr. Do's Wild Ride,1984,Universal,2,Alternating,,,,,,2,0.04
+arcade,mspacman,mspacman.zip,Ms. Pac-Man,1981,Midway,2,Alternating,,,,,,2,0.02
+arcade,natodef,natodef.zip,NATO Defense,1982,Pacific Novelty,2,Alternating,,,,,,1,0.03
+arcade,nyny,nyny.zip,New York New York,1980,Sigma Enterprises Inc.,2,Alternating,,,,,,1,0.02
+arcade,nitedrvr,nitedrvr.zip,Night Driver,1976,Atari,2,Alternating,,,,,,2,0.0
+arcade,omegrace,omegrace.zip,Omega Race,1981,Midway,2,Alternating,,,,,,2,0.01
+arcade,orbitron,orbitron.zip,Orbitron,,Signatron USA,2,Alternating,,,,,,2,0.01
+arcade,pacland,pacland.zip,Pac-Land (set 1),1984,Namco,2,Alternating,,,,,,2,0.07
+arcade,pacman,pacman.zip,Pac-Man (Midway),1980,[Namco] (Midway license),2,Alternating,,,,,,2,0.01
+arcade,pacplus,pacplus.zip,Pac-Man Plus,1982,[Namco] (Midway license),2,Alternating,,,,,,2,0.02
+arcade,paperboy,paperboy.zip,Paperboy (rev 3),1984,Atari Games,1,1-Player,,,,,,3,0.27
+arcade,pengo,pengo.zip,Pengo (set 1 rev c),1982,Sega,2,Alternating,,,,,,3,0.03
+arcade,pepper2,pepper2.zip,Pepper II,1982,Exidy,1,1-Player,,,,,,2,0.02
+arcade,phoenix,phoenix.zip,Phoenix (Amstar),1980,Amstar,2,Alternating,,,,,,1,0.02
+arcade,pisces,pisces.zip,Pisces,,Subelectro,2,Alternating,,,,,,2,0.01
+arcade,pitfall2,pitfall2.zip,Pitfall II,1985,Sega,2,Alternating,,,,,,2,0.06
+arcade,pleiads,pleiads.zip,Pleiads (Tehkan),1981,Tehkan,2,Alternating,,,,,,1,0.02
+arcade,polaris,polaris.zip,Polaris (set 1),1980,Taito,2,Alternating,,,,,,1,0.01
+arcade,polepos,polepos.zip,Pole Position,1982,Namco,1,1-Player,,,,,,2,0.06
+Don,polepos2,polepos2.zip,Pole Position II,1983,Namco,1,1-Player,Spinner/Dial/Paddle,1,1,0,0,2,0.08
+arcade,pooyan,pooyan.zip,Pooyan,1982,Konami,2,Alternating,,,,,,2,0.03
+arcade,popeye,popeye.zip,Popeye (revision D),1982,Nintendo,2,Alternating,,,,,,2,0.04
+arcade,puckman,puckman.zip,PuckMan (Japan set 1),1980,Namco,2,Alternating,,,,,,2,0.01
+arcade,pulsar,pulsar.zip,Pulsar,1981,Sega,1,1-Player,,,,,,1,0.01
+arcade,punchout,punchout.zip,Punch-Out!!,1984,Nintendo,1,1-Player,,,,,,2,0.16
+arcade,qbert,qbert.zip,Q*bert (US),1982,Gottlieb,2,Alternating,,,,,,2,0.02
+arcade,qbertqub,qbertqub.zip,Q*bert's Qubes,1983,Mylstar,1,1-Player,,,,,,2,0.04
+arcade,qix,qix.zip,Qix (set 1),1981,Taito America Corporation,2,Alternating,,,,,,3,0.02
+arcade,quantum,quantum.zip,Quantum (rev 2),1982,Atari,1,1-Player,,,,,,3,0.04
+arcade,r2dtank,r2dtank.zip,R2D Tank,1980,Sigma Enterprises Inc.,2,Alternating,,,,,,2,0.01
+arcade,radarscp,radarscp.zip,Radar Scope,1980,Nintendo,2,Alternating,,,,,,1,0.02
+arcade,rallyx,rallyx.zip,Rally X,1980,Namco,2,Alternating,,,,,,3,0.01
+arcade,reactor,reactor.zip,Reactor,1982,Gottlieb,1,1-Player,,,,,,2,0.03
+arcade,redalert,redalert.zip,Red Alert,1981,Irem + GDI,2,Alternating,,,,,,1,0.04
+arcade,redbaron,redbaron.zip,Red Baron,1980,Atari,1,1-Player,,,,,,2,0.02
+arcade,jedi,jedi.zip,Return of the Jedi,1984,Atari,1,1-Player,,,,,,2,0.13
+arcade,ripoff,ripoff.zip,Rip Off,1979,Cinematronics,2,Alternating,,,,,,1,0.01
+arcade,robotron,robotron.zip,Robotron (Solid Blue label),1982,Williams,1,1-Player,,,,,,2,0.03
+arcade,satansat,satansat.zip,Satan of Saturn,1981,SNK,2,Alternating,,,,,,1,0.02
+arcade,shollow,shollow.zip,Satan's Hollow (set 1),1981,Bally Midway,2,Alternating,,,,,,2,0.04
+arcade,scramble,scramble.zip,Scramble,1981,Konami,2,Alternating,,,,,,2,0.01
+arcade,seawolf,seawolf.zip,Sea Wolf,1976,Midway,1,1-Player,,,,,,1,0.0
+arcade,seawolf2,seawolf2.zip,Sea Wolf II,1978,Midway,2,Alternating,,,,,,1,0.01
+arcade,sharkatt,sharkatt.zip,Shark Attack,1980,Pacific Novelty,2,Alternating,,,,,,1,0.02
+arcade,sinistar,sinistar.zip,Sinistar (revision 3),1982,Williams,1,1-Player,,,,,,2,0.05
+arcade,skydiver,skydiver.zip,Sky Diver,1978,Atari,2,Simultaneous,,,,,,2,0.01
+arcade,skyraid,skyraid.zip,Sky Raider,1978,Atari,1,1-Player,,,,,,2,0.01
+arcade,snapjack,snapjack.zip,Snap Jack,1982,Universal,2,Alternating,,,,,,2,0.02
+arcade,solarfox,solarfox.zip,Solar Fox,1981,Bally Midway,2,Alternating,,,,,,3,0.03
+arcade,solarq,solarq.zip,Solar Quest,1981,Cinematronics,1,1-Player,,,,,,1,0.01
+arcade,spacecr,spacecr.zip,Space Cruiser,1981,Taito Corporation,2,Alternating,,,,,,3,0.05
+arcade,spacduel,spacduel.zip,Space Duel,1980,Atari,2,Simultaneous,,,,,,2,0.02
+arcade,sdungeon,sdungeon.zip,Space Dungeon,1981,Taito America Corporation,2,Alternating,,,,,,3,0.03
+arcade,spacefb,spacefb.zip,Space Firebird (Nintendo),1980,Nintendo,2,Alternating,,,,,,1,0.01
+arcade,spacfury,spacfury.zip,Space Fury (revision C),1981,Sega,2,Alternating,,,,,,3,0.03
+arcade,invaders,invaders.zip,Space Invaders,1978,Midway,2,Alternating,,,,,,1,0.01
+arcade,invad2ct,invad2ct.zip,"Space Invaders II (Midway, cocktail)",1980,Midway,2,Alternating,,,,,,1,0.01
+arcade,invadpt2,invadpt2.zip,Space Invaders Part II (Taito),1979,Taito,2,Alternating,,,,,,1,0.01
+arcade,spaceod,spaceod.zip,Space Odyssey,1981,Sega,2,Alternating,,,,,,2,0.04
+arcade,panic,panic.zip,Space Panic (version E),1980,Universal,2,Alternating,,,,,,2,0.01
+arcade,spacewar,spacewar.zip,Space Wars,1978,Cinematronics,2,Alternating,,,,,,1,0.0
+arcade,spectar,spectar.zip,Spectar (revision 3),1980,Exidy,1,1-Player,,,,,,2,0.01
+arcade,speedfrk,speedfrk.zip,Speed Freak,1979,Vectorbeam,2,Alternating,,,,,,1,0.01
+arcade,spiders,spiders.zip,Spiders (set 1),1981,Sigma Enterprises Inc.,1,1-Player,,,,,,1,0.02
+arcade,spyhunt,spyhunt.zip,Spy Hunter,1983,Bally Midway,1,1-Player,,,,,,2,0.1
+arcade,starcas,starcas.zip,Star Castle (version 3),1980,Cinematronics,1,1-Player,,,,,,1,0.01
+arcade,starcrus,starcrus.zip,Star Cruiser,1977,RamTek,2,Alternating,,,,,,2,0.0
+arcade,starfire,starfire.zip,Star Fire (set 1),1979,Exidy,2,Alternating,,,,,,1,0.02
+arcade,starforc,starforc.zip,Star Force,1984,Tehkan,2,Alternating,,,,,,2,0.08
+arcade,starhawk,starhawk.zip,Star Hawk,1981,Cinematronics,2,Alternating,,,,,,1,0.0
+arcade,starjack,starjack.zip,Star Jacker (Sega),1983,Sega,2,Alternating,,,,,,2,0.05
+arcade,startrek,startrek.zip,Star Trek,1982,Sega,1,1-Player,,,,,,3,0.04
+arcade,starwars,starwars.zip,Star Wars (rev 2),1983,Atari,1,1-Player,,,,,,2,0.04
+arcade,stargate,stargate.zip,Stargate,1981,Williams,1,1-Player,,,,,,2,0.03
+arcade,starshp1,starshp1.zip,Starship 1,1977,Atari,1,1-Player,,,,,,2,0.01
+arcade,streakng,streakng.zip,Streaking,1981,Shoei,2,Alternating,,,,,,1,0.01
+arcade,subroc3d,subroc3d.zip,Subroc-3D,1982,Sega,1,1-Player,,,,,,2,0.08
+arcade,subs,subs.zip,Subs,1977,Atari,2,Alternating,,,,,,2,0.01
+arcade,sundance,sundance.zip,Sundance,1979,Cinematronics,2,Alternating,,,,,,1,0.01
+arcade,sbagman,sbagman.zip,Super Bagman,1984,Valadon Automation,2,Alternating,,,,,,4,0.03
+arcade,sbrkout,sbrkout.zip,Super Breakout,1978,Atari,1,1-Player,,,,,,2,0.0
+arcade,superbug,superbug.zip,Super Bug,1977,Atari,1,1-Player,,,,,,2,0.01
+arcade,scobra,scobra.zip,Super Cobra,1981,Konami,2,Alternating,,,,,,2,0.02
+arcade,superpac,superpac.zip,Super Pac-Man,1982,Namco,2,Alternating,,,,,,2,0.02
+arcade,spnchout,spnchout.zip,Super Punch-Out!!,1984,Nintendo,1,1-Player,,,,,,2,0.17
+arcade,ssi,ssi.zip,Super Space Invaders '91 (World),1990,Taito Corporation Japan,2,Alternating,,,,,,2,0.57
+arcade,szaxxon,szaxxon.zip,Super Zaxxon,1982,Sega,2,Alternating,,,,,,2,0.04
+arcade,swimmer,swimmer.zip,Swimmer (set 1),1982,Tehkan,2,Alternating,,,,,,2,0.03
+arcade,tacscan,tacscan.zip,Tac/Scan,1982,Sega,1,1-Player,,,,,,3,0.03
+arcade,tailg,tailg.zip,Tailgunner,1979,Cinematronics,1,1-Player,,,,,,1,0.01
+arcade,tankbatt,tankbatt.zip,Tank Battalion,1980,Namco,2,Alternating,,,,,,1,0.01
+arcade,tankfrce,tankfrce.zip,Tank Force (US),1991,Namco,2,Alternating,,,,,,2,0.65
+arcade,tapper,tapper.zip,Tapper (Budweiser),1983,Bally Midway,2,Alternating,,,,,,2,0.08
+arcade,targ,targ.zip,Targ,1980,Exidy,1,1-Player,,,,,,2,0.01
+arcade,tempest,tempest.zip,Tempest (rev 3),1980,Atari,1,1-Player,,,,,,3,0.02
+arcade,esb,esb.zip,The Empire Strikes Back,1985,Atari Games,1,1-Player,,,,,,2,0.07
+arcade,thehand,thehand.zip,The Hand,1981,T.I.C.,2,Alternating,,,,,,1,0.03
+arcade,thief,thief.zip,Thief,1981,Pacific Novelty,2,Alternating,,,,,,1,0.02
+arcade,timeplt,timeplt.zip,Time Pilot,1982,Konami,2,Alternating,,,,,,3,0.03
+arcade,tron,tron.zip,Tron (set 1),1982,Bally Midway,2,Alternating,,,,,,3,0.05
+arcade,turbo,turbo.zip,Turbo,1981,Sega,1,1-Player,,,,,,2,0.06
+arcade,tutankhm,tutankhm.zip,Tutankham,1982,Konami,2,Alternating,,,,,,2,0.02
+arcade,ultratnk,ultratnk.zip,Ultra Tank,1978,Atari,2,Alternating,,,,,,2,0.01
+arcade,vanguard,vanguard.zip,Vanguard (SNK),1981,SNK,2,Alternating,,,,,,2,0.03
+arcade,venture,venture.zip,Venture (version 5 set 1),1981,Exidy,1,1-Player,,,,,,2,0.03
+arcade,hustler,hustler.zip,Video Hustler,1981,Konami,2,Alternating,,,,,,2,0.01
+arcade,wacko,wacko.zip,Wacko,1982,Bally Midway,2,Alternating,,,,,,3,0.04
+arcade,warofbug,warofbug.zip,War of the Bugs or Monsterous Manouvers in a Mushroom Maze,1981,Armenia,2,Alternating,,,,,,1,0.01
+arcade,wotw,wotw.zip,War of the Worlds,1981,Cinematronics,1,1-Player,,,,,,1,0.01
+arcade,warlords,warlords.zip,Warlords,1980,Atari,4,Simultaneous,,,,,,2,0.01
+arcade,warrior,warrior.zip,Warrior,1978,Vectorbeam,2,Alternating,,,,,,1,0.01
+arcade,wow,wow.zip,Wizard of Wor,1980,Midway,2,Alternating,,,,,,3,0.02
+arcade,xevious,xevious.zip,Xevious (Namco),1982,Namco,2,Alternating,,,,,,2,0.04
+arcade,zaxxon,zaxxon.zip,Zaxxon (set 1),1982,Sega,2,Alternating,,,,,,2,0.03
+arcade,zektor,zektor.zip,Zektor (revision B),1982,Sega,1,1-Player,,,,,,3,0.04
+atari2600,Adventure,Adventure.zip,Adventure,,,2,Simultaneous,Gamepad,1,1,0,0,0,0.0
+atari2600,Combat,Combat.zip,Combat,,,2,Simultaneous,Gamepad,1,1,0,0,0,0.0
+atari2600,Haunted House,Haunted House.zip,Haunted House,,,2,Simultaneous,Gamepad,1,1,0,0,0,0.0
+atari2600,Super-Man,Super-Man.zip,Super-Man,,,2,Simultaneous,Gamepad,1,1,0,0,0,0.0
+atari2600,Yar's Revenge,Yar's Revenge.zip,Yar'S Revenge,,,2,Simultaneous,Gamepad,1,1,0,0,0,0.0
+dreamcast,+Start Reicast,+Start Reicast.sh,+Start Reicast,,,2,Simultaneous,Gamepad,6,2,4,4,0,0.0
+nes,"Legend of Zelda, The (USA) (Rev A)","Legend of Zelda, The (USA) (Rev A).zip","Legend Of Zelda, The (Usa) (Rev A)",,,2,Alternating,Gamepad,2,2,0,0
+nes,"Super Mario Bros. (Japan, USA)","Super Mario Bros. (Japan, USA).zip","Super Mario Bros. (Japan, Usa)",,,2,Alternating,Gamepad,2,2,0,0
+nes,Super Mario Bros. 2 (USA),Super Mario Bros. 2 (USA).zip,Super Mario Bros. 2 (Usa),,,2,Alternating,Gamepad,2,2,0,0,0,0.07
+nes,Super Mario Bros. 3 (USA),Super Mario Bros. 3 (USA).zip,Super Mario Bros. 3 (Usa),,,2,Alternating,Gamepad,2,2,0,0,0,0.22
+nes,Super Spy Hunter (USA),Super Spy Hunter (USA).zip,Super Spy Hunter (Usa),,,2,Alternating,Gamepad,2,2,0,0,0,0.14
+nes,Wrecking Crew (World),Wrecking Crew (World).zip,Wrecking Crew (World),,,2,Alternating,Gamepad,2,2,0,0,0,0.03
+nes,Zelda II - The Adventure of Link (USA),Zelda II - The Adventure of Link (USA).zip,Zelda Ii - The Adventure Of Link (Usa),,,2,Alternating,Gamepad,2,2,0,0,0,0.08
+pc,+Start rpix86,+Start rpix86.sh,+Start Rpix86,,,2,Simultaneous,Gamepad,8,2,6,6,0,0.0
+ports,Aleph One Engine - Marathon,Aleph One Engine - Marathon.sh,Aleph One Engine - Marathon,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Aleph One Engine - Marathon 2,Aleph One Engine - Marathon 2.sh,Aleph One Engine - Marathon 2,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Aleph One Engine - Marathon Infinity,Aleph One Engine - Marathon Infinity.sh,Aleph One Engine - Marathon Infinity,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Descent 2 Rebirth,Descent 2 Rebirth.sh,Descent 2 Rebirth,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Descent Rebirth,Descent Rebirth.sh,Descent Rebirth,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Doom,Doom.sh,Doom,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Doom2,Doom2.sh,Doom2,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Duke Nukem 3D,Duke Nukem 3D.sh,Duke Nukem 3D,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,exitmsg,exitmsg.bin,Exitmsg,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Quake,Quake.sh,Quake,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Wolfenstein 3D - Spear of Destiny Demo,Wolfenstein 3D - Spear of Destiny Demo.sh,Wolfenstein 3D - Spear Of Destiny Demo,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+ports,Wolfenstein 3D demo,Wolfenstein 3D demo.sh,Wolfenstein 3D Demo,,,2,Alternating,Gamepad,6,2,4,4,0,0.0
+sega32x,Sonic and Knuckles & Sonic 3,Sonic and Knuckles & Sonic 3.zip,Sonic And Knuckles & Sonic 3,,,2,Simultaneous,Gamepad,6,2,4,4,0,2.39
+sega32x,Sonic the Hedgehog,Sonic the Hedgehog.zip,Sonic The Hedgehog,,,2,Simultaneous,Gamepad,6,2,4,4,0,0.37
+sega32x,Sonic the Hedgehog 2,Sonic the Hedgehog 2.zip,Sonic The Hedgehog 2,,,2,Simultaneous,Gamepad,6,2,4,4,0,0.72
+sega32x,Teenage Mutant Hero Turtles - The Hyperstone Heist,Teenage Mutant Hero Turtles - The Hyperstone Heist.zip,Teenage Mutant Hero Turtles - The Hyperstone Heist,,,2,Simultaneous,Gamepad,6,2,4,4,0,0.62
+trs-80,BASIC-games-1,BASIC-games-1.DSK,Basic-Games-1,,,1,Alternating,Gamepad,0,0,0,0,0,0.2
+trs-80,BASIC-games-3,BASIC-games-3.DSK,Basic-Games-3,,,1,Alternating,Gamepad,0,0,0,0,0,0.2
+trs-80,NEWDOS_80,NEWDOS_80.DSK,Newdos 80,,,1,Alternating,Gamepad,0,0,0,0,0,0.2

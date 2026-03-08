@@ -1,1 +1,13 @@
 backups/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# KLOV scraping intermediate files
+arcade_controls_klov_data.json
+control_discrepancies.csv
+
+# Backup files
+*.backup.csv
