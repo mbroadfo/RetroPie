@@ -11,3 +11,4 @@ control_discrepancies.csv
 
 # Backup files
 *.backup.csv
+scripts/debug_search/

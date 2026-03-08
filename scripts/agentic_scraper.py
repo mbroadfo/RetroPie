@@ -11,11 +11,13 @@ LLM only interprets the extracted Controls text (200 tokens vs 15,000)
 """
 
 import asyncio
+import base64
 import csv
 import json
 import os
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 from playwright.async_api import async_playwright
 from datetime import datetime
@@ -120,52 +122,138 @@ class ArcadeControlExtractor:
     async def extract_google_search_urls(self, game_title: str) -> List[str]:
         """
         Fetch search results and extract top 10 result URLs.
-        Uses DuckDuckGo Lite (HTML-only version) for reliable parsing.
+        Uses Bing search which is more bot-tolerant than DuckDuckGo.
         Returns list of URLs to try for control information.
         """
         clean_title = re.sub(r'\([^)]*\)', '', game_title).strip()
-        search_query = f"{clean_title} arcade controls"
-        # Use DuckDuckGo Lite - simpler HTML structure
-        search_url = f"https://lite.duckduckgo.com/lite/?q={search_query.replace(' ', '+')}"
+        # Broad query - just game name + arcade, no "controls" to get more varied results
+        search_query = f'{clean_title} arcade'
+        
+        # Use Bing - works with headed browser
+        search_url = f"https://www.bing.com/search?q={urllib.parse.quote_plus(search_query)}"
         
         async with async_playwright() as p:
-            browser = await p.chromium.launch(headless=True)
-            page = await browser.new_page()
+            browser = await p.chromium.launch(
+                headless=False,  # Use headed mode to avoid bot detection
+                args=['--disable-blink-features=AutomationControlled']
+            )
+            
+            context = await browser.new_context(
+                user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36',
+                viewport={'width': 1920, 'height': 1080}
+            )
+            
+            await context.add_init_script("""
+                Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
+            """)
+            
+            page = await context.new_page()
             
             try:
-                print(f"  Searching DuckDuckGo: {search_query}")
+                print(f"  Searching Bing: {search_query}")
+                
                 await page.goto(search_url, wait_until='domcontentloaded', timeout=15000)
                 await asyncio.sleep(2)
                 
-                # Get all links from the page
-                all_links = await page.query_selector_all('a')
+                # Bing uses various selectors depending on result type
                 urls = []
                 
-                for link in all_links:
-                    href = await link.get_attribute('href')
-                    if href:
-                        # DuckDuckGo Lite uses actual URLs (not tracking redirects)
-                        if href.startswith('http') and 'duckduckgo.com' not in href:
-                            # Filter out social media and common non-useful domains
-                            if not any(domain in href.lower() for domain in [
-                                'youtube.com', 'facebook.com', 'twitter.com', 'instagram.com',
-                                'pinterest.com', 'amazon.com', 'ebay.com'
-                            ]):
-                                if href not in urls:  # Avoid duplicates
-                                    urls.append(href)
-                                    if len(urls) >= 10:
-                                        break
+                # Try multiple selector strategies
+                selectors_to_try = [
+                    '.b_algo h2 a',  # Standard organic results
+                    'li.b_algo a[href^="http"]',  # Any http link in result
+                    '#b_results .b_algo a',  # Results container
+                    'h2 a[href^="http"]'  # Fallback to any h2 link
+                ]
+                
+                for selector in selectors_to_try:
+                    links = await page.query_selector_all(selector)
+                    
+                    if len(links) > 0:
+                        for link in links[:25]:  # Try more links - expect many false matches
+                            href = await link.get_attribute('href')
+                            if href:
+                                actual_url = self._decode_bing_url(href)
+                                if actual_url and self._is_valid_result_url(actual_url):
+                                    if actual_url not in urls:
+                                        urls.append(actual_url)
+                                        if len(urls) >= 20:  # Get up to 20 URLs
+                                            break
+                        if len(urls) > 0:
+                            break  # Stop trying selectors if we found results
+                
+                # Fallback: get all cite elements (Bing's displayed URLs)
+                if len(urls) < 3:
+                    cite_elements = await page.query_selector_all('cite')
+                    for cite in cite_elements:
+                        text = await cite.inner_text()
+                        if text and text.startswith('http'):
+                            # Reconstruct URL from displayed cite
+                            url = text.split()[0] if ' ' in text else text
+                            if self._is_valid_result_url(url) and url not in urls:
+                                urls.append(url)
+                                if len(urls) >= 10:
+                                    break
                 
                 await browser.close()
-                print(f"  Found {len(urls)} URLs from search")
+                
+                print(f"  Found {len(urls)} URLs")
                 if len(urls) > 0:
                     print(f"  Sample: {urls[0][:70]}...")
                 return urls
                 
             except Exception as e:
-                print(f"  ERROR fetching search results: {e}")
+                print(f"  ERROR: {e}")
                 await browser.close()
                 return []
+    
+    def _decode_bing_url(self, bing_url: str) -> Optional[str]:
+        """Extract actual target URL from Bing redirect URL."""
+        # If it's already a direct URL, return it
+        if not 'bing.com' in bing_url:
+            return bing_url
+        
+        try:
+            # Bing format: bing.com/ck/a?...&u=a1aHR0cHM6Ly93d3cuZXhhbXBsZS5jb20v&...
+            # The 'u' parameter is base64 encoded URL
+            parsed = urllib.parse.urlparse(bing_url)
+            params = urllib.parse.parse_qs(parsed.query)
+            
+            if 'u' in params:
+                encoded = params['u'][0]
+                # Remove 'a1' prefix if present
+                if encoded.startswith('a1'):
+                    encoded = encoded[2:]
+                # Decode base64
+                decoded = base64.b64decode(encoded + '==').decode('utf-8')  # Add padding
+                # URL decode in case it's double-encoded
+                decoded = urllib.parse.unquote(decoded)
+                return decoded
+            
+            return bing_url  # Return original if can't decode
+        except:
+            return bing_url
+    
+    def _is_valid_result_url(self, url: str) -> bool:
+        """Check if URL is valid for arcade control extraction."""
+        if not url or not url.startswith('http'):
+            return False
+        
+        # Only filter out search engines and obviously irrelevant sites
+        # Be permissive - we expect many false matches but that's okay
+        excluded_domains = [
+            'duckduckgo.com', 'bing.com', 'google.com', 'yahoo.com',
+            'youtube.com', 'facebook.com', 'twitter.com', 'instagram.com',
+            'amazon.com', 'ebay.com', 'walmart.com', 'target.com',
+            'linkedin.com', 'indeed.com', 'glassdoor.com',
+            'groupon.com', 'yelp.com',
+            'birdie.care', 'birdie.com'  # Healthcare company false match
+        ]
+        
+        url_lower = url.lower()
+        
+        # Only exclude obvious non-game-related sites
+        return not any(domain in url_lower for domain in excluded_domains)
     
     async def fetch_page_and_extract_controls(self, url: str, rom_name: str) -> Optional[Dict]:
         """
@@ -408,7 +496,7 @@ CRITICAL RULES:
             return {
                 "status": "failed",
                 "error": f"Could not extract controls from any source (tried {len(url_variations)} standard sites + search engine)",
-                "attempts": [v['source'] for v in url_variations] + ["DuckDuckGo search (up to 10 results)"]
+                "attempts": [v['source'] for v in url_variations] + ["Search engine (up to 20 results)"]
             }
         
         # Step 3: Generate LLM prompt
